@@ -1,0 +1,14 @@
+{
+  "name": "kadak-chai-pos",
+  "version": "1.0.0",
+  "description": "Kadak Junction - Complete POS System",
+  "scripts": {
+    "start": "npx serve -s . -l 3000"
+  },
+  "keywords": ["pos", "restaurant", "billing"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
